@@ -212,8 +212,7 @@
                 featPre: "Proof of Work",
                 featMain: "Recent Systems Built",
                 featViewAll: "View All Projects",
-                projTitle: "Sample <span class='text-blue-600 dark:text-blue-400'>Projects</span>",
-                projSub: "A visual tour of the platforms we've built.",
+                projTitle: "Recent <span class='text-blue-600 dark:text-blue-400'>Project</span>",
                 
                 // P1: Visitor Management
                 p1Title: "Visitor Management System",
@@ -222,46 +221,12 @@
                 p1B2: "<strong>Kiosk Registration & RFID:</strong> A multi-step reception flow allowing guests to log destination details, capture ID photos, and scan assigned RFID cards.",
                 p1B3: "<strong>Comprehensive Operations:</strong> Centralized visitor and employee galleries paired with date-filtered reporting logs to maintain a secure audit trail.",
 
-                // P2: Petty Cash
-                p2Title: "Petty Cash Management System",
-                p2Desc: "A fully digital financial platform designed to replace manual petty cash processes. It streamlines voucher management, automates approval loops, and tracks budgets by account code in real-time.",
-                p2B1: "<strong>Real-Time Dashboard:</strong> Instantly monitor Current Balance, Imprest Amount, Total Disbursed, and Pending Approvals.",
-                p2B2: "<strong>Digital Workflow:</strong> Create disbursements with high-res attachments and an automated sign-off loop that instantly notifies approvers.",
-                p2B3: "<strong>Advanced Reporting:</strong> Generate replenishment summaries with automated VAT calculations, secured by a full system audit trail.",
-
-                // P3: Broker Management
-                p3Title: "Broker Management System",
-                p3Desc: "A comprehensive dual-portal real estate platform that streamlines property operations. It empowers managers to track team performance while giving brokers the tools to manage client pipelines and unit inventory.",
-                p3B1: "<strong>Dual-Role Dashboards:</strong> Dedicated interfaces for Managers (to monitor agent stats and total occupancy) and Brokers (to manage personal leads and active deals).",
-                p3B2: "<strong>Interactive Reservation Portal:</strong> A public-facing feature allowing clients to select floor levels, view unit specifications, and seamlessly reserve properties.",
-                p3B3: "<strong>Advanced Analytics & Funnels:</strong> Real-time tracking of client sales funnels (Prospect to Success), unit status distributions, and monthly growth charts.",
-
-                // P4: Elite Croupier
-                p4Title: "Elite Croupier Training Academy",
-                p4Desc: "A world-class online learning platform founded by casino veterans. Designed to train the next generation of professionals for luxury land-based casinos and international cruise ships with accredited certification.",
-                p4B1: "<strong>Dealer Training Portal:</strong> Interactive modules covering Blackjack, Poker, Baccarat, and Roulette with step-by-step instructions and secure, anti-cheat assessments.",
-                p4B2: "<strong>Instructor Control Panel:</strong> A centralized admin dashboard to manage course content, oversee student applications, and track payment types.",
-                p4B3: "<strong>Student Profiling:</strong> Comprehensive data collection for trainee enrollment, ensuring graduates meet current rigorous casino hiring standards.",
-
                 // P5: LLAS
                 p5Title: "LLAS Accounting System",
                 p5Desc: "A single-entry bookkeeping platform designed specifically for Filipino small businesses and professionals to maintain strict, BIR-compliant financial records.",
                 p5B1: "<strong>Financial Dashboard & Ledgers:</strong> Monitor monthly receipts, cash disbursements, and net cash flow with a dynamic Chart of Accounts.",
                 p5B2: "<strong>BIR-Compliant Reporting:</strong> Automatically generate chronological Journal-Ledgers, VAT Books, Profit & Loss statements, and Excel-based records.",
                 p5B3: "<strong>Granular User Management:</strong> Strict role-based access for General Managers, Comptrollers, Tax Officers, and Payroll Officers.",
-
-                // P6: RE Mentor
-                p6Title: "RE Mentor System",
-                p6Desc: "An online enrollment and management portal designed for real estate board exam reviewers. It streamlines student onboarding, manual payment validation, and automated learning allocation.",
-                p6B1: "<strong>Automated Classroom Sync:</strong> Leverages Google API & OAuth to automatically trigger Google Classroom invitations the moment an admin validates a student's payment.",
-                p6B2: "<strong>Multi-Step Enrollment:</strong> A seamless onboarding pipeline guiding users from account creation through GCASH QR code payment and reference submission.",
-                p6B3: "<strong>Admin Management Portal:</strong> A centralized dashboard to monitor pending vs. active enrollees, track growth analytics over time, and manage \"Full Access\" plan statuses.",
-
-                // P7: SG Invoice
-                p7Title: "SG Invoice System",
-                p7Desc: "A proprietary internal tool built to automate billing, track client invoices, and send dynamic email reminders for pending payments.",
-                p7B1: "One-click PDF invoice generation.",
-                p7B2: "Dashboard metrics for monthly recurring revenue.",
 
                 // About Page
                 pageTitleAbout: 'About Us | SG Webworks',
@@ -364,8 +329,7 @@
                 featPre: "Mga Halimbawa ng Gawa",
                 featMain: "Mga Kamakailang Sistema",
                 featViewAll: "Tingnan Lahat ng Proyekto",
-                projTitle: "Sample na mga <span class='text-blue-600 dark:text-blue-400'>Proyekto</span>",
-                projSub: "Biswal na pagtingin sa mga sistemang binuo namin.",
+                projTitle: "Mga Kamakailang <span class='text-blue-600 dark:text-blue-400'>Proyekto</span>",
                 
                 // P1: Visitor Management
                 p1Title: "Visitor Management System",
@@ -374,46 +338,12 @@
                 p1B2: "<strong>Kiosk Registration & RFID:</strong> Isang mabilis na reception flow kung saan pwede mag-log ng destination details, kumuha ng ID photos, at mag-scan ng naka-assign na RFID cards.",
                 p1B3: "<strong>Comprehensive Operations:</strong> Centralized gallery ng mga visitors at employees na may kasamang date-filtered reports para sa mas secure na audit trail.",
 
-                // P2: Petty Cash
-                p2Title: "Petty Cash Management System",
-                p2Desc: "Isang fully digital financial platform na ginawa para palitan ang manual na petty cash process. Pinapadali nito ang voucher management, automated na ang approval loops, at naba-budget track per account code in real-time.",
-                p2B1: "<strong>Real-Time Dashboard:</strong> Agad na ma-monitor ang Current Balance, Imprest Amount, Total Disbursed, at mga Pending Approvals.",
-                p2B2: "<strong>Digital Workflow:</strong> Gumawa ng disbursements na may high-res attachments at automated na sign-off loop na agad nagno-notify sa mga approvers.",
-                p2B3: "<strong>Advanced Reporting:</strong> Madaling mag-generate ng replenishment summaries na may automated VAT calculations, at secured ng buong system audit trail.",
-
-                // P3: Broker Management
-                p3Title: "Broker Management System",
-                p3Desc: "Isang dual-portal real estate platform na nagpapaayos ng property operations. Binibigyan nito ng kapangyarihan ang managers na ma-track ang team performance habang binibigyan ang brokers ng tools para i-manage ang kanilang client pipelines at unit inventory.",
-                p3B1: "<strong>Dual-Role Dashboards:</strong> May nakalaang interface para sa Managers (para i-monitor ang agent stats at total occupancy) at para sa Brokers (para i-manage ang mga personal leads at active deals).",
-                p3B2: "<strong>Interactive Reservation Portal:</strong> Isang public-facing na feature kung saan pwedeng pumili ang clients ng floor levels, makita ang unit specs, at madaling mag-reserve ng properties.",
-                p3B3: "<strong>Advanced Analytics & Funnels:</strong> Real-time tracking ng client sales funnels (mula Prospect hanggang Success), unit status distributions, at monthly growth charts.",
-
-                // P4: Elite Croupier
-                p4Title: "Elite Croupier Training Academy",
-                p4Desc: "Isang world-class online learning platform na itinatag ng mga casino veterans. Ginawa para i-train ang susunod na henerasyon ng professionals para sa mga luxury land-based casinos at international cruise ships na may accredited certification.",
-                p4B1: "<strong>Dealer Training Portal:</strong> Interactive modules na nagco-cover ng Blackjack, Poker, Baccarat, at Roulette na may step-by-step instructions at secure, anti-cheat assessments.",
-                p4B2: "<strong>Instructor Control Panel:</strong> Isang centralized admin dashboard para i-manage ang course content, bantayan ang student applications, at i-track ang mga payment types.",
-                p4B3: "<strong>Student Profiling:</strong> Kumpletong pagkuha ng data para sa trainee enrollment, para masiguro na papasa ang mga graduates sa mahigpit na casino hiring standards ngayon.",
-
                 // P5: LLAS
                 p5Title: "LLAS Accounting System",
                 p5Desc: "Isang single-entry bookkeeping platform na idinisenyo para sa mga Pilipinong small businesses at professionals para mapanatili ang tama at BIR-compliant na financial records.",
                 p5B1: "<strong>Financial Dashboard & Ledgers:</strong> I-monitor ang monthly receipts, cash disbursements, at net cash flow gamit ang isang dynamic na Chart of Accounts.",
                 p5B2: "<strong>BIR-Compliant Reporting:</strong> Awtomatikong mag-generate ng chronological na Journal-Ledgers, VAT Books, Profit & Loss statements, at mga Excel-based na records.",
                 p5B3: "<strong>Granular User Management:</strong> Mahigpit at role-based na access para sa mga General Managers, Comptrollers, Tax Officers, at Payroll Officers.",
-
-                // P6: RE Mentor
-                p6Title: "RE Mentor System",
-                p6Desc: "Isang online enrollment at management portal para sa mga nagre-review sa real estate board exam. Pinapabilis nito ang student onboarding, manual payment validation, at automated learning allocation.",
-                p6B1: "<strong>Automated Classroom Sync:</strong> Gumagamit ng Google API & OAuth para awtomatikong mag-trigger ng Google Classroom invitations pagka-validate ng admin sa payment ng estudyante.",
-                p6B2: "<strong>Multi-Step Enrollment:</strong> Isang madaling proseso ng enrollment na gumagabay sa users mula sa account creation hanggang sa GCASH QR code payment at pag-submit ng reference.",
-                p6B3: "<strong>Admin Management Portal:</strong> Isang centralized dashboard para i-monitor ang mga pending at active enrollees, i-track ang growth analytics, at i-manage ang \"Full Access\" plan statuses.",
-
-                // P7: SG Invoice
-                p7Title: "SG Invoice System",
-                p7Desc: "Isang internal tool na ginawa para i-automate ang billing, i-track ang client invoices, at magpadala ng dynamic na email reminders para sa mga pending payments.",
-                p7B1: "One-click na pag-generate ng PDF invoice.",
-                p7B2: "Dashboard metrics para sa pag-monitor ng monthly recurring revenue.",
 
                 // About Page
                 pageTitleAbout: 'Tungkol sa Amin | SG Webworks',

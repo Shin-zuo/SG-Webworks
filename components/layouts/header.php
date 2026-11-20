@@ -120,7 +120,7 @@
                         <a href="./" class="nav-link px-3 py-2 rounded-md text-sm transition-colors" data-i18n="navHome">Home</a>
                         <a href="about" class="nav-link px-3 py-2 rounded-md text-sm transition-colors" data-i18n="navAbout">About</a>
                         <a href="contact" class="nav-link px-3 py-2 rounded-md text-sm transition-colors" data-i18n="navContact">Contact Us</a>
-                        <a href="projects" class="nav-link px-3 py-2 rounded-md text-sm transition-colors" data-i18n="navProjects">Projects</a>
+                        <a href="project.php" class="nav-link px-3 py-2 rounded-md text-sm transition-colors" data-i18n="navProjects">Projects</a>
                     </div>
                 </div>
 
@@ -147,7 +147,7 @@
                 <a href="./" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 dark:text-gray-100 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors" data-i18n="navHome">Home</a>
                 <a href="about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 dark:text-gray-100 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors" data-i18n="navAbout">About</a>
                 <a href="contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 dark:text-gray-100 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors" data-i18n="navContact">Contact Us</a>
-                <a href="projects" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 dark:text-gray-100 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors" data-i18n="navProjects">Projects</a>
+                <a href="project.php" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 dark:text-gray-100 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors" data-i18n="navProjects">Projects</a>
             </div>
         </div>
     </nav>

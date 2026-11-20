@@ -353,7 +353,7 @@
                         Recent Systems Built
                     </p>
                 </div>
-                <a href="projects" class="hidden md:inline-flex items-center text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 font-semibold transition-colors">
+                <a href="project.php" class="hidden md:inline-flex items-center text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 font-semibold transition-colors">
                     <span data-i18n="featViewAll">View All Projects</span>
                     <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                 </a>
@@ -367,7 +367,9 @@
                         <div class="w-3 h-3 rounded-full bg-green-400"></div>
                     </div>
                     <div class="h-48 bg-gray-800 relative overflow-hidden border-b border-gray-200 dark:border-gray-700">
-    <img src="assets/images/VMS-snip/vms1.png" alt="Project Screenshot 1" class="w-full h-full object-cover object-top">
+                        <a href="visitor-management.php" title="Open Visitor Management System screenshot carousel" aria-label="Open Visitor Management System screenshot carousel">
+                            <img src="assets/images/vms/vms-1.png" alt="Visitor Management System project preview" class="w-full h-full object-cover object-top">
+                        </a>
 </div>
                     <div class="p-6">
                         <div class="flex flex-wrap gap-2 mb-3">
@@ -387,7 +389,9 @@
                         <div class="w-3 h-3 rounded-full bg-green-400"></div>
                     </div>
                     <div class="h-48 bg-gray-800 relative overflow-hidden border-b border-gray-200 dark:border-gray-700">
-     <img src="assets/images/LLAS/1.png" alt="Project Screenshot 2" class="w-full h-full object-cover object-top">
+                       <a href="llas-accounting.php" title="Open LLAS Accounting System screenshot carousel" aria-label="Open LLAS Accounting System screenshot carousel">
+                           <img src="assets/images/llas-accounting/llas-1.png" alt="LLAS Accounting System project preview" class="w-full h-full object-cover object-top">
+                       </a>
 </div>
                     <div class="p-6">
                         <div class="flex flex-wrap gap-2 mb-3">
@@ -407,22 +411,26 @@
                         <div class="w-3 h-3 rounded-full bg-green-400"></div>
                     </div>
                     <div class="h-48 bg-gray-800 relative overflow-hidden border-b border-gray-200 dark:border-gray-700">
-   <img src="assets/images/Croupier/1.png" alt="Project Screenshot 3" class="w-full h-full object-cover object-top">
+   <img src="assets/images/college-tutor/Screenshot (14).png" alt="Project Screenshot 4" class="w-full h-full object-cover object-top">
 </div>
                     <div class="p-6">
                         <div class="flex flex-wrap gap-2 mb-3">
-                            <span class="px-2 py-1 text-xs font-semibold bg-blue-100 text-blue-600 dark:bg-indigo-900/30 dark:text-blue-400 rounded">React</span>
-                            <span class="px-2 py-1 text-xs font-semibold bg-black text-white dark:bg-white-800 dark:text-black-100 border border-gray-700 rounded">Next.js</span>
-                            <span class="px-2 py-1 text-xs font-semibold bg-green-100 text-green-600 dark:bg-green-900/30 dark:text-green-400 rounded">Node.js</span>
+                            <span class="px-2 py-1 text-xs font-semibold bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400 rounded">React</span>
+                            <span class="px-2 py-1 text-xs font-semibold bg-indigo-100 text-indigo-600 dark:bg-indigo-900/30 dark:text-indigo-400 rounded">AI/ML</span>
+                            <span class="px-2 py-1 text-xs font-semibold bg-green-100 text-green-600 dark:bg-green-900/30 dark:text-green-400 rounded">PWA</span>
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Elite Croupier Training Academy</h3>
-                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">A world-class online learning platform founded by casino veterans. Designed to train the next generation of professionals for luxury land-based casinos and international cruise ships with accredited certification.</p>
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">College Tutor</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">An AI-assisted online study platform designed for college students, offering structured lessons, practice quizzes, and 24/7 AI tutoring across 42+ degree programs with offline access and Progressive Web App capabilities.</p>
+                        <a href="slideshow.php" class="inline-flex items-center text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 font-semibold transition-colors">
+                            View Slideshow
+                            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
                     </div>
                 </div>
             </div>
             
             <div class="mt-8 text-center md:hidden reveal-on-scroll">
-                <a href="projects" class="inline-flex items-center justify-center px-6 py-3 border border-gray-300 dark:border-gray-600 rounded-md text-base font-medium text-gray-700 dark:text-gray-200 bg-white dark:bg-gray-800 hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors">
+                <a href="project.php" class="inline-flex items-center justify-center px-6 py-3 border border-gray-300 dark:border-gray-600 rounded-md text-base font-medium text-gray-700 dark:text-gray-200 bg-white dark:bg-gray-800 hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors">
                     <span data-i18n="featViewAll">View All Projects</span>
                 </a>
             </div>
