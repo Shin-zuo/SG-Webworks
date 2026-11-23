@@ -1,4 +1,8 @@
-<?php include 'components/layouts/header.php'; ?>
+<?php
+$pageTitle = 'High School Tutor AI Learning Platform | SG Webworks';
+$pageDescription = 'Explore High School Tutor, an AI-powered study and exam preparation platform for Philippine students in Grades 7 to 12.';
+include 'components/layouts/header.php';
+?>
 
 <main class="flex-grow pt-32 pb-16 bg-gray-50 dark:bg-gray-900">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

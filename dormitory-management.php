@@ -1,4 +1,8 @@
-<?php include 'components/layouts/header.php'; ?>
+<?php
+$pageTitle = 'Dormitory Management System | SG Webworks';
+$pageDescription = 'Explore a dormitory management system for room allocation, resident records, billing, maintenance, and resident self-service.';
+include 'components/layouts/header.php';
+?>
 
 <main class="flex-grow pt-32 pb-16 bg-gray-50 dark:bg-gray-900">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

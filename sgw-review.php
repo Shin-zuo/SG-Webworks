@@ -1,4 +1,8 @@
-<?php include 'components/layouts/header.php'; ?>
+<?php
+$pageTitle = 'SGW Review Online Exam Preparation | SG Webworks';
+$pageDescription = 'Explore SGW Review, an online study platform for Philippine board, civil service, and entrance exams with review modules and mock tests.';
+include 'components/layouts/header.php';
+?>
 
 <main class="flex-grow pt-32 pb-16 bg-gray-50 dark:bg-gray-900">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

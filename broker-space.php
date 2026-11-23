@@ -1,4 +1,8 @@
-<?php include 'components/layouts/header.php'; ?>
+<?php
+$pageTitle = 'BrokerSpace Real Estate Broker Network | SG Webworks';
+$pageDescription = 'Explore BrokerSpace, a platform for verified real estate brokers to share property listings, find co-broking partners, and coordinate deals.';
+include 'components/layouts/header.php';
+?>
 
 <main class="flex-grow pt-32 pb-16 bg-gray-50 dark:bg-gray-900">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

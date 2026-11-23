@@ -1,4 +1,8 @@
-<?php include 'components/layouts/header.php'; ?>
+<?php
+$pageTitle = 'EduPilot AI Lesson Planning for Teachers | SG Webworks';
+$pageDescription = 'Explore EduPilot, an AI lesson planning and quiz platform for Philippine high school teachers, aligned with DepEd curricula.';
+include 'components/layouts/header.php';
+?>
 
 <main class="flex-grow pt-32 pb-16 bg-gray-50 dark:bg-gray-900">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

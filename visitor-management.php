@@ -1,4 +1,8 @@
-<?php include 'components/layouts/header.php'; ?>
+<?php
+$pageTitle = 'Visitor Management and Facility Access System | SG Webworks';
+$pageDescription = 'Explore SGW visitor management software for visitor check-ins, pre-registration, branded portals, and facility access operations.';
+include 'components/layouts/header.php';
+?>
 
 <main class="flex-grow pt-32 pb-16 bg-gray-50 dark:bg-gray-900">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

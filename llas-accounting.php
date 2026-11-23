@@ -1,4 +1,8 @@
-<?php include 'components/layouts/header.php'; ?>
+<?php
+$pageTitle = 'LLAS Accounting and Bookkeeping System | SG Webworks';
+$pageDescription = 'Explore LLAS, a bookkeeping platform for Filipino businesses and professionals with VAT calculations, financial reports, and Excel exports.';
+include 'components/layouts/header.php';
+?>
 
 <main class="flex-grow pt-32 pb-16 bg-gray-50 dark:bg-gray-900">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

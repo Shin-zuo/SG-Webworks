@@ -4,16 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
+    <?php if (isset($pageTitle, $pageDescription)): ?>
+    <title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?></title>
+    <meta name="title" content="<?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?>">
+    <meta name="description" content="<?= htmlspecialchars($pageDescription, ENT_QUOTES, 'UTF-8') ?>">
+    <?php else: ?>
     <title data-i18n="pageTitle">SG Web Software Development Services</title>
     
     <meta name="title" content="SG Web Software Development Services">
     <meta name="description" content="We specialize in crafting high-performance custom software, enterprise POS systems, real estate broker management platforms, and secure digital ecosystems using modern technologies like React, Next.js, Node.js, and Laravel.">
+    <?php endif; ?>
     <meta name="keywords" content="Custom Software Development, Web Applications, POS Systems, Inventory Management, Real Estate Software, Accounting Systems, Laravel, React, Node.js, Next.js, API Integration">
     <meta name="author" content="SG Web Software Development Services">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#1E40AF"> <meta property="og:type" content="website">
+    <?php if (isset($pageTitle, $pageDescription)): ?>
+    <meta property="og:title" content="<?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?>">
+    <meta property="og:description" content="<?= htmlspecialchars($pageDescription, ENT_QUOTES, 'UTF-8') ?>">
+    <?php else: ?>
     <meta property="og:url" content="https://www.yourdomain.com/"> <meta property="og:title" content="SG Web Software Development Services">
     <meta property="og:description" content="We specialize in crafting high-performance custom software, enterprise POS systems, and secure digital ecosystems.">
+    <?php endif; ?>
 
     
     <link rel="icon" type="image/png" href="sg-logo.jpg" sizes="32x32">  
